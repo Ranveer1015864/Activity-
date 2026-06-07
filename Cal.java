@@ -7,5 +7,9 @@ class Cal{
         int d=a-b;
         System.out.println("Subtraction="+d);
 
+        int e=a*b;
+        System.out.println("Multiplication= "+e);
+
     }
+
 }
