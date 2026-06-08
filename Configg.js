@@ -1,0 +1,1 @@
+console.js('configs for the project resides here')
